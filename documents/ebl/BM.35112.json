@@ -1,0 +1,260 @@
+{
+ "_note": "Record of the electronic Babylonian Library (https://www.ebl.lmu.de/library/BM.35112), retrieved 24 December 2026, licence CC BY-NC-SA 4.0. Shortened: only the fields listed here; word-by-word text, folios and image metadata removed.",
+ "museumNumber": {
+  "prefix": "BM",
+  "number": "35112",
+  "suffix": ""
+ },
+ "accession": {
+  "prefix": "Sp-II",
+  "number": "657",
+  "suffix": ""
+ },
+ "description": "Astronomical Diary. + 35124. LBAT 661 + 664.",
+ "collection": "Babylon",
+ "museum": "THE_BRITISH_MUSEUM",
+ "width": {},
+ "length": {},
+ "thickness": {},
+ "joins": [
+  [
+   {
+    "museumNumber": {
+     "prefix": "BM",
+     "number": "35112",
+     "suffix": ""
+    },
+    "isChecked": true,
+    "joinedBy": "",
+    "date": "",
+    "note": "",
+    "legacyData": "",
+    "isInFragmentarium": true,
+    "isEnvelope": false
+   },
+   {
+    "museumNumber": {
+     "prefix": "BM",
+     "number": "35124",
+     "suffix": ""
+    },
+    "isChecked": true,
+    "joinedBy": "",
+    "date": "",
+    "note": "",
+    "legacyData": "",
+    "isInFragmentarium": true,
+    "isEnvelope": false
+   }
+  ]
+ ],
+ "record": [
+  {
+   "user": "Hunger",
+   "type": "Transliteration",
+   "date": "2024-02-21T14:54:21.668646"
+  },
+  {
+   "user": "Xie",
+   "type": "Revision",
+   "date": "2026-02-13T08:52:12.448272"
+  }
+ ],
+ "notes": {
+  "text": "",
+  "parts": []
+ },
+ "references": [
+  {
+   "id": "RN808a",
+   "type": "COPY",
+   "pages": "no. 661",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "RN808a",
+    "type": "book",
+    "title": "Late Babylonian Astronomical and Related Texts",
+    "title-short": "LBAT",
+    "author": [
+     {
+      "family": "Pinches",
+      "given": "Theophilus G."
+     },
+     {
+      "family": "Strassmaier",
+      "given": "Johann"
+     }
+    ],
+    "editor": [
+     {
+      "family": "Sachs",
+      "given": "Abraham"
+     },
+     {
+      "family": "Schaumberger",
+      "given": "Johann"
+     }
+    ],
+    "collection-title": "Brown University Studies",
+    "container-title-short": "LBAT",
+    "publisher": "Brown University Press",
+    "publisher-place": "Providence, RI",
+    "issued": {
+     "date-parts": [
+      [
+       1955
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "RN3551",
+   "type": "DISCUSSION",
+   "pages": "278",
+   "notes": "Astronomical Diary. + 35124. LBAT 661 + 664.",
+   "linesCited": [],
+   "document": {
+    "id": "RN3551",
+    "author": [
+     {
+      "family": "Leichty",
+      "given": "Erle"
+     },
+     {
+      "family": "Finkel",
+      "given": "Irving L."
+     },
+     {
+      "family": "Walker",
+      "given": "Christopher B.F."
+     }
+    ],
+    "title": "Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V",
+    "publisher": "Zaphon",
+    "publisher-place": "Münster",
+    "collection-title": "Dubsar",
+    "container-title-short": "Dubsar",
+    "collection-number": "10",
+    "title-short": "Catalogue of the Babylonian Tablets in the British Museum",
+    "volume": "4-5",
+    "type": "book",
+    "issued": {
+     "date-parts": [
+      [
+       2019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hunger2022astronomical",
+   "type": "EDITION",
+   "pages": "195–196",
+   "notes": "",
+   "linesCited": [],
+   "document": {
+    "id": "hunger2022astronomical",
+    "author": [
+     {
+      "family": "Hunger",
+      "given": "Hermann"
+     }
+    ],
+    "title": "Astronomical Diaries and Related Texts from Babylonia: Volume IV. Undated Diaries and Addenda",
+    "publisher": "Verlag der Österreichischen Akademie der Wissenschaften",
+    "publisher-place": "Wien",
+    "collection-title": "Astronomical Diaries and Related Text from Babylonia",
+    "container-title-short": "ADART",
+    "type": "book",
+    "citation-label": "hunger2022astronomical",
+    "issued": {
+     "date-parts": [
+      [
+       2022
+      ]
+     ]
+    },
+    "collection-number": "4",
+    "DOI": "10.1553/978OEAW90325"
+   }
+  },
+  {
+   "id": "RN698",
+   "type": "DISCUSSION",
+   "pages": "203, 217",
+   "notes": "Astronomical Diary. Hunger, ADART IV, Undated Diaries: p. 195–196.",
+   "linesCited": [],
+   "document": {
+    "id": "RN698",
+    "author": [
+     {
+      "given": "Joachim",
+      "family": "Oelsner"
+     }
+    ],
+    "title": "Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit",
+    "publisher": "Eötvös Loránd Tudományegyetem",
+    "publisher-place": "Budapest",
+    "URL": "http://books.google.com/books/about/Materialien_zur_babylonischen_Gesellscha.html?id=Mb1tAAAAMAAJ",
+    "type": "book",
+    "citation-label": "RN698",
+    "issued": {
+     "date-parts": [
+      [
+       1986
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "traditionalReferences": [
+  "ADART 4 195–196",
+  "ADART 4, 195–196",
+  "LBAT 661",
+  "LBAT No. 661",
+  "LBAT no. 661",
+  "LBAT, 661",
+  "LBAT, No. 661",
+  "LBAT, no. 661",
+  "Pinches, LBAT 661",
+  "Pinches, LBAT No. 661",
+  "Pinches, LBAT no. 661",
+  "Pinches, LBAT, 661",
+  "Pinches, LBAT, No. 661",
+  "Pinches, LBAT, no. 661"
+ ],
+ "genres": [
+  {
+   "category": [
+    "CANONICAL",
+    "Technical",
+    "Astronomy",
+    "Astronomical Diaries"
+   ],
+   "uncertain": false
+  }
+ ],
+ "script": {
+  "period": "Late Babylonian",
+  "periodModifier": "None",
+  "uncertain": false,
+  "sortKey": 16
+ },
+ "externalNumbers": {
+  "cdliNumber": "P364799",
+  "bmIdNumber": "W_Sp-II-657"
+ },
+ "projects": [],
+ "introduction": {
+  "text": "",
+  "parts": []
+ },
+ "atf": "@obverse\n1'. [...] x# x# x# x# [...]\n#tr.en: […]… […] \n$ single ruling\n2'. [... DI]R AN ZA GE₆ 4 [...]\n#tr.en: [… clou]ds were in the sky. Night of the 4th, […]\n3'. [... U]SAN AN SIG GIŠ.K[UN A ...]\n#tr.en: [… fir]st part of the night, Mars was […] below ϑ Leo[nis …]\n4'. [... i]s le₁₀ 1 KUŠ₃ G[E₆ ...] x# x# 2 KUŠ₃\n#tr.en: […] 1 cubit […] α Tauri. Ni[ght …] 2 cubits …\n5'. [... SA]G GE₆ sin e x# [...]\n#tr.en: [… begin]ning of the night, the moon was […] above … […]\n6'. [...] KUŠ₃ 15 9 na [...]\n#tr.en: […] cubits […] The 15th, sunrise to moonset: 9° […]\n7'. [...] x# x# x# [...]\n#tr.en: […] … […] \n$ (break of 7 to 9 lines)\n14'. [...] x# [...]\n#tr.en: […] … […] \n$ single ruling\n15'. [...] ar₂? MUL₂-MUL₂? 8?# SI?# ŠU₂?\n16'. [...] x# DIR AN ZA\n17'. [...] DIR# AN# ZA# ZI IR\n@reverse\n1. [... S]IPA-ZI 1 ⅔ KUŠ₃\n#tr.en: […] 1 ⅔ cubits [… of Or]ion?.\n2. [...] KI? °\\° 3 [...] x# 1 GE₆ DIR muš\n#tr.en: […] … °\\° 3 […] … sunset to moonrise: 1°, measured (despite) clouds.\n4. [...] SIG MUL₂ KUR ša₂ DUR nu-nu 2 ½ KUŠ₃\n#tr.en: […] 2 ½ cubits below η Piscium.\n5. [... i]s le₁₀ 20 SI sin# x# [...]\n#tr.en: [… the moon was] 20 fingers […] α Tauri, the moon being … […]\n6. [...] x# [...]\n#tr.en: […] … […]\n7. [...]\n#tr.en: […]\n8. [...] x# TA [...]\n#tr.en: […] … from […]\n9. [... ana 1 GIN₂ KU₃-BABB]AR qa-lu-u₂ i-[nu-šu₂ ...]\n#tr.en:  [… for 1 shekel of] refined [sil]ver. At [that time, …]\n10. [...] x#\n#tr.en: […] … \n$ single ruling\n11. [...] SAG MUL₂.BABBAR-KA-TUH-A ŠUR U[D-DA? ...]\n#tr.en: […] flashed […] the head of the Panther, [its ligh]t? […]\n12. [... ar₂] MUL₂.BABBAR 1 ½ KUŠ₃ ana NIM GUB GE₆ 7\n#tr.en: […] it stood 1 ½ cubits [behind] Jupiter to the east. Night of the 7th,\n13. [...] x# ša₂ SI MAŠ₂ ⅔ KUŠ₃ ana SI-šu₂ ša₂ ULU₃ G[IN?]\n#tr.en: [… the moon was] ⅔ cubit […] of β Capricorni, it was set? towards its southern horn.\n14. [...] ina IGI MUL₂ KUR ša₂ DUR nu-nu 2 KUŠ₃\n#tr.en: […] 2 cubits in front of η Piscium.\n15. [...] ½ KUŠ₃ GE₆ 18 ina ZALAG₂ sin ina IGI MUL₂ is le₁₀ 2 KUŠ₃\n#tr.en: […] ½ cubit […] Night of the 18th, last part of the night, the moon was 2 cubits in front of α Tauri.\n16. [...] 20 ina še-ri₃ DIR AN DIB bu-tuq TIR-AN A₂ SI u KUR GI[B]\n#tr.en: […] The 20th, in the morning, clouds crossed the sky; a section of a rainbow stretched on the north and east side.\n17. [...] TUK-u₂ TA E.UZ₂ ana SI ŠUR\n#tr.en: […] which had […,] flashed from above the Goat star to the north.\n18. [... GE₆ 2]5 ina ZALAG₂ sin SIG MUL₂ TUR {1} ša₂ 4# KUŠ₃# ar₂# LUGAL# 2 KUŠ₃\n#tr.en: [… Night of the 2]5th, last part of the night, the moon was 2 cubits below ρ Leonis.\n19. [...] x# ½ DANNA GE₆ ana# ZALAG₂?# [...]\n#tr.en: […] ... 15° before sunrise?, […]\n20. [... x]+1 PI ŠE-GIŠ [...]\n#tr.en: [… x]+1 pān; sesame, […]",
+ "signs": "X X X X\nABZ112 ABZ579 ABZ13 ABZ586 ABZ427 4\nABZ107 ABZ13 ABZ592 ABZ296 ABZ77 ABZ579\nABZ296 ABZ335 ABZ480 ABZ318 ABZ427 X X ABZ570 ABZ318\nABZ115 ABZ427 ABZ411 ABZ411 ABZ411 ABZ308 X\nABZ318 ABZ470 9 ABZ70\nX X X\nX\nABZ306 ABZ376 ABZ376 ABZ598 ABZ112 ABZ545\nX ABZ112 ABZ579 ABZ13 ABZ586\nABZ112 ABZ579 ABZ13 ABZ586 ABZ84 ABZ232\nABZ295 ABZ537 ABZ84 ABZ480 ABZ572 ABZ318\nABZ461 ABZ480 ABZ480 ABZ480 X ABZ480 ABZ427 ABZ112 ABZ579 ABZ374\nABZ592 ABZ376 ABZ366 ABZ597 ABZ108 ABZ75 ABZ75 ABZ570 ABZ74 ABZ318\nABZ296 ABZ335 ABZ411 ABZ411 ABZ112 ABZ411 ABZ411 ABZ411 X\nX\n\nX ABZ139\nABZ480 ABZ480 ABZ595 ABZ468 ABZ381 ABZ62 ABZ537 ABZ318 ABZ142 ABZ75 ABZ545\nX\nABZ115 ABZ376 ABZ381 ABZ15 ABZ167 ABZ579 ABZ101 ABZ381 ABZ335\nABZ306 ABZ376 ABZ381 ABZ480 ABZ74 ABZ318 ABZ480 ABZ433 ABZ206 ABZ427 ABZ598n1\nX ABZ597 ABZ112 ABZ76 ABZ572 ABZ318 ABZ480 ABZ112 ABZ545 ABZ597 ABZ49 ABZ206\nABZ1 ABZ449 ABZ376 ABZ366 ABZ597 ABZ108 ABZ75 ABZ75 ABZ570 ABZ318\nABZ74 ABZ318 ABZ427 18 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ1 ABZ449 ABZ376 ABZ296 ABZ335 ABZ570 ABZ318\nABZ411 ABZ411 ABZ1 ABZ367 ABZ483 ABZ112 ABZ579 ABZ13 ABZ537 ABZ371 ABZ574 ABZ367 NUN&NUN ABZ13 ABZ334 ABZ112 ABZ411 ABZ366 ABZ67\nABZ574 ABZ318 ABZ139 ABZ308 ABZ211 ABZ480 ABZ112 ABZ101\nABZ427 25 ABZ1 ABZ393 ABZ411 ABZ411 ABZ411 ABZ592 ABZ376 ABZ144 ABZ480 ABZ597 4 ABZ318 ABZ306 ABZ151 ABZ570 ABZ318\nX ABZ74 ABZ166 ABZ371 ABZ427 ABZ480 ABZ393\nX ABZ480 ABZ383 ABZ367 ABZ296",
+ "ocredSigns": "ABZ592 ABZ84 ABZ480 ABZ572 ABZ318 \nX ABZ74 \nABZ480 ABZ427 ABZ123 ABZ374 \nABZ592 ABZ376 ABZ366 ABZ597 ABZ397 \nABZ335 ABZ471 ABZ112 \nABZ139 \nABZ480 ABZ62 ABZ537 ABZ537 ABZ318 \nABZ115 ABZ376 ABZ381 ABZ15 ABZ167 ABZ579 ABZ101 \nABZ376 ABZ381 ABZ480 ABZ74 ABZ318 ABZ480 ABZ433 ABZ206 ABZ427 ABZ598n1 \nABZ597 ABZ112 ABZ76 ABZ572 ABZ318 ABZ480 ABZ112 ABZ545 ABZ597 ABZ49 \nABZ1 ABZ449 ABZ376 ABZ366 X X ABZ75 ABZ75 ABZ570 ABZ318 \nABZ74 ABZ318 ABZ427 X ABZ1 ABZ393 ABZ472 ABZ1 ABZ449 ABZ376 ABZ570 \nABZ471 ABZ1 ABZ367 ABZ483 ABZ123 ABZ13 ABZ537 ABZ371 X ABZ539 ABZ80 ABZ375 ABZ308 ABZ13 \nABZ318 ABZ139 ABZ308 X X ABZ480 ABZ112 ABZ101 \nX ABZ1 ABZ393 ABZ472 ABZ592 ABZ376 ABZ144 \nABZ74 ABZ306 ABZ371 ABZ427 ABZ480 \nABZ383\nABZ586 \nABZ75 ABZ75 ABZ570 ABZ74 ABZ318 \nABZ318 \nABZ334 ABZ433 ABZ112 ABZ381 \nABZ318\nABZ13 ABZ586 ABZ427 X \nABZ399 ABZ13 ABZ592 ABZ76 \nABZ335 ABZ480 ABZ318 ABZ411 \nABZ480 ABZ427 ABZ472 ABZ308 \nABZ318 ABZ470 X \nABZ123",
+ "publication": ""
+}

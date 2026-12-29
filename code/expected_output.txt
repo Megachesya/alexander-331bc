@@ -1,0 +1,126 @@
+Python 3.12.16
+months compared: 7693 from 652 BC 01-22 to 31 BC 12-18
+
+1. BM 35112 alone, month V  [E1 E2u E3 E4 E5]
+  1. 331 BC 08-09        1.5   E1=0.0 E2u=0.4 E3=1.1 E4=0.0 E5=0.0
+  2. 165 BC 08-04        3.4   E1=0.2 E2u=0.2 E3=0.6 E4=0.0 E5=2.4
+  3. 651 BC 08-07        3.5   E1=0.2 E2u=1.9 E3=0.1 E4=0.3 E5=1.0
+  4. 557 BC 08-17        3.6   E1=0.0 E2u=0.2 E3=0.0 E4=3.3 E5=0.2
+  5. 34 BC 08-25         4.5   E1=1.0 E2u=0.7 E3=0.9 E4=1.8 E5=0.2
+  6. 166 BC 08-15        4.9   E1=0.1 E2u=0.0 E3=0.4 E4=1.8 E5=2.6
+  August 331 BC: rank 1 of 7693, 1.5
+
+2. BM 35112 alone, months IV and V  [E1 E2u E3 E4 E5 E7 E8 E9]
+  1. 331 BC 08-09        3.4   E1=0.0 E2u=0.4 E3=1.1 E4=0.0 E5=0.0 E7=1.9 E8=0.0 E9=0.0
+  2. 34 BC 08-25         6.1   E1=1.0 E2u=0.7 E3=0.9 E4=1.8 E5=0.2 E7=0.9 E8=0.2 E9=0.5
+  3. 237 BC 08-19        7.8   E1=0.3 E2u=0.6 E3=3.9 E4=0.0 E5=0.2 E7=0.9 E8=1.5 E9=0.4
+  4. 165 BC 08-04       11.0   E1=0.2 E2u=0.2 E3=0.6 E4=0.0 E5=2.4 E7=4.2 E8=1.4 E9=1.9
+  5. 166 BC 08-15       15.2   E1=0.1 E2u=0.0 E3=0.4 E4=1.8 E5=2.6 E7=1.6 E8=3.8 E9=5.0
+  6. 425 BC 08-27       15.7   E1=1.0 E2u=0.6 E3=0.6 E4=0.1 E5=9.3 E7=2.6 E8=0.7 E9=0.9
+  August 331 BC: rank 1 of 7693, 3.4
+
+3. BOTH TABLETS, nine entries  [E1 E2 E3 E4 E5 E6 E7 E8 E9]
+  1. 331 BC 08-09        3.5   E1=0.0 E2=0.2 E3=1.1 E4=0.0 E5=0.0 E6=0.3 E7=1.9 E8=0.0 E9=0.0
+  2. 165 BC 08-04       16.3   E1=0.2 E2=5.5 E3=0.6 E4=0.0 E5=2.4 E6=0.1 E7=4.2 E8=1.4 E9=1.9
+  3. 128 BC 08-14       24.0   E1=16.0 E2=0.0 E3=0.0 E4=0.0 E5=0.3 E6=3.2 E7=0.0 E8=2.1 E9=2.3
+  4. 109 BC 08-14       25.8   E1=16.0 E2=2.8 E3=0.2 E4=0.4 E5=0.6 E6=3.2 E7=0.0 E8=1.4 E9=1.2
+  5. 34 BC 08-25        30.0   E1=1.0 E2=8.6 E3=0.9 E4=1.8 E5=0.2 E6=16.0 E7=0.9 E8=0.2 E9=0.5
+  6. 166 BC 08-15       33.8   E1=0.1 E2=2.6 E3=0.4 E4=1.8 E5=2.6 E6=16.0 E7=1.6 E8=3.8 E9=5.0
+  7. 518 BC 08-07       34.6   E1=16.0 E2=8.9 E3=0.1 E4=1.8 E5=0.3 E6=3.2 E7=2.9 E8=0.7 E9=0.8
+  8. 425 BC 08-27       35.0   E1=1.0 E2=3.9 E3=0.6 E4=0.1 E5=9.3 E6=16.0 E7=2.6 E8=0.7 E9=0.9
+  9. 475 BC 08-11       35.2   E1=0.2 E2=2.4 E3=0.0 E4=0.6 E5=16.0 E6=1.6 E7=4.0 E8=10.1 E9=0.2
+  10. 240 BC 08-22       35.9   E1=16.0 E2=0.4 E3=1.3 E4=4.5 E5=1.6 E6=1.5 E7=4.0 E8=3.9 E9=2.8
+  August 331 BC: rank 1 of 7693, 3.5
+
+4. BM 37037 alone, years 336-271 BC  [B2 B3 B4 B6]
+  1. 296 BC 09-10        0.9   B2=0.2 B3=0.4 B4=0.3 B6=0.1
+  2. 331 BC 08-09        1.8   B2=0.2 B3=1.3 B4=0.0 B6=0.3
+  3. 288 BC 08-13        3.9   B2=3.6 B3=0.1 B4=0.1 B6=0.2
+  4. 277 BC 09-10        8.2   B2=4.4 B3=0.6 B4=1.2 B6=2.0
+  August 331 BC: rank 5 of 7693, 1.8
+
+5. Best month of each rival year, nine entries
+  331 BC: -330-08-09        3.5
+  330 BC: -329-09-26       54.4
+  311 BC: -310-08-27       55.3
+  310 BC: -309-09-14       68.1
+  298 BC: -297-08-05       71.8
+  297 BC: -296-07-24       77.6
+  296 BC: -295-09-10       39.5
+  182 BC: -181-08-12       54.4
+  165 BC: -164-08-04       16.3
+  128 BC: -127-08-14       24.0
+
+6. Computed values, entry by entry (offset in longitude / latitude, cubits; E7 in degrees of time)
+  331 BC 08-09, total 3.5
+     E1 Moon     vs Jupiter  recorded 1.5   night  6e  computed +1.5 / +0.8
+     E2 Moon     vs bet Cap  recorded 0.67  night 10e  computed -1.0 / -0.2
+     E3 Moon     vs eta Psc  recorded 2     night 15m  computed -2.8 / -2.2
+     E4 Moon     vs alf Tau  recorded 2     night 18m  computed -2.2 / +1.0
+     E5 Moon     vs rho Leo  recorded 2     night 25m  computed -0.3 / -2.1
+     E6 Moon     vs Venus    recorded 2.5   night 24m  computed -2.1 / -2.3
+     E7 Moon     vs horizon  recorded 1     night 15  computed 3.7 deg
+     E8 Moon     vs eta Psc  recorded 2.5   night 18m  computed -0.1 / -2.5
+     E9 Moon     vs alf Tau  recorded 0.83  night 21m  computed -0.2 / +0.9
+  296 BC 09-10, total 39.5
+     E1 Moon     vs Jupiter  recorded 1.5   night  3e  computed +1.5 / -1.3
+     E2 Moon     vs bet Cap  recorded 0.67  night  8e  computed -0.3 / -0.7
+     E3 Moon     vs eta Psc  recorded 2     night 13m  computed -2.3 / -0.7
+     E4 Moon     vs alf Tau  recorded 2     night 18m  computed +11.0 / +1.5
+     E5 Moon     vs rho Leo  recorded 2     night 25m  computed +11.0 / -2.3
+     E6 Moon     vs Venus    recorded 2.5   night 24m  computed -2.7 / -2.7
+     E7 Moon     vs horizon  recorded 1     night 14  computed 2.0 deg
+     E8 Moon     vs eta Psc  recorded 2.5   night 15e  computed -0.9 / -1.1
+     E9 Moon     vs alf Tau  recorded 0.83  night 18e  computed -0.9 / +2.4
+  297 BC 07-24, total 77.6
+     E1 Moon     vs Jupiter  recorded 1.5   night  3m  computed -0.1 / -3.0
+     E2 Moon     vs bet Cap  recorded 0.67  night 11e  computed +1.0 / -1.4
+     E3 Moon     vs eta Psc  recorded 2     night 16e  computed -2.7 / -0.5
+     E4 Moon     vs alf Tau  recorded 2     night 18m  computed -8.1 / +4.0
+     E5 Moon     vs rho Leo  recorded 2     night 25m  computed -8.5 / -1.7
+     E6 Moon     vs Venus    recorded 2.5   night 24m  computed -18.6 / -2.0
+     E7 Moon     vs horizon  recorded 1     night 14  computed -2.9 deg
+     E8 Moon     vs eta Psc  recorded 2.5   night 19e  computed -0.2 / -0.5
+     E9 Moon     vs alf Tau  recorded 0.83  night 22m  computed -0.4 / +3.4
+  311 BC 08-27, total 55.3
+     E1 Moon     vs Jupiter  recorded 1.5   night  2e  computed +27.9 / +0.7
+     E2 Moon     vs bet Cap  recorded 0.67  night  9e  computed -0.1 / -0.5
+     E3 Moon     vs eta Psc  recorded 2     night 15m  computed -1.3 / -3.4
+     E4 Moon     vs alf Tau  recorded 2     night 18m  computed -1.6 / +0.3
+     E5 Moon     vs rho Leo  recorded 2     night 25m  computed +4.5 / -0.8
+     E6 Moon     vs Venus    recorded 2.5   night 24m  computed -41.2 / -0.8
+     E7 Moon     vs horizon  recorded 1     night 15  computed -2.8 deg
+     E8 Moon     vs eta Psc  recorded 2.5   night 18m  computed +0.6 / -3.6
+     E9 Moon     vs alf Tau  recorded 0.83  night 21m  computed +0.0 / +0.2
+
+7. Leaving entries out: how often is August 331 BC still first?
+  any 1 of 9 removed: first in 9 of 9 cases
+  any 2 of 9 removed: first in 36 of 36 cases
+  any 3 of 9 removed: first in 79 of 84 cases
+
+8. Month begin one day early or late, allowed for every month (the better of three)
+   331 BC 08-09 3.5; 627 BC 08-11 16.1; 165 BC 08-04 16.3; 69 BC 08-21 19.5
+
+9. Held-out entries, obverse of BM 35112, read as month III of the same year
+  H1: August 331 BC scores 0.01; share of all months that do as well (score <= 1): 0.030
+  H2: August 331 BC scores 0.08; share of all months that do as well (score <= 1): 0.168
+  H1 for Venus: night 7m, -0.9 / +0.9 cubits; H2: computed 9.7 deg
+   nine entries + both: 331 BC 08-09 3.6; 128 BC 08-14 40.1; 144 BC 08-11 41.0
+
+10. The conflict: Mars in month III of 331 BC
+   night  4, Mars minus tet Leo: -11.1 / -3.8 cubits
+   night  6, Mars minus tet Leo: -10.5 / -3.8 cubits
+   night  9, Mars minus tet Leo: -9.7 / -3.8 cubits
+   night 14, Mars minus tet Leo: -8.2 / -3.8 cubits
+   night  4, Mars minus eps Leo: -0.8 / -3.8 cubits
+   night  6, Mars minus eps Leo: -0.2 / -3.8 cubits
+   night  9, Mars minus eps Leo: +0.7 / -3.8 cubits
+   night 14, Mars minus eps Leo: +2.1 / -3.8 cubits
+   all entries, Mars at tet Leo: 331 BC 08-09 19.6; 128 BC 08-14 56.1; 109 BC 08-14 56.5
+   all entries, Mars at eps Leo: 331 BC 08-09 3.6; 128 BC 08-14 42.8; 109 BC 08-14 49.2
+
+11. Background: stars, Jupiter and Venus turned by random angles, best of all months each time
+   both tablets: 600 trials, best 2.4, median 21.6; as good as 3.5: 0.5 %
+   BM 35112 alone (E1-E5, E7-E9): best 1.2, median 7.0; as good as 3.4: 7.3 %
+figures/fig3_sky_test.png
+=== finished without errors

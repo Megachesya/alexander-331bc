@@ -1,0 +1,17 @@
+source,link,accessed,licence,used_for,seen
+"eBL record BM.37037 (edition H. Hunger, entered 2026-11-30)",https://www.ebl.lmu.de/library/BM.37037,2026-12-24,CC BY-NC-SA 4.0,"transliteration, translation, bibliography, photograph; saved in documents/ebl/",yes
+"eBL record BM.35112 (edition H. Hunger, 2024-02-21, rev. Xie 2026-02-13)",https://www.ebl.lmu.de/library/BM.35112,2026-12-24,CC BY-NC-SA 4.0,the same,yes
+"eBL records BM.36761 and BM.36390 (ADART I, No. -330)",https://www.ebl.lmu.de/library/BM.36761 ; https://www.ebl.lmu.de/library/BM.36390,2026-12-24,CC BY-NC-SA 4.0,"comparison, section 5 and fig. 5",yes
+"eBL record Rm.845 (ADART I, No. -328), BM.35024 (No. -324)",https://www.ebl.lmu.de/library/Rm.845 ; https://www.ebl.lmu.de/library/BM.35024,2026-12-24,CC BY-NC-SA 4.0,regnal years of Alexander in diaries,yes
+"eBL, 1,554 records of the genre Astronomical Diaries",https://www.ebl.lmu.de,2026-12-24,CC BY-NC-SA 4.0,data/wording_counts.csv,yes (texts not redistributed)
+"Hunger, H. 2022, Astronomical Diaries and Related Texts from Babylonia IV, Vienna, p. 195-196, 329-330",,,in copyright,edition of both tablets,only through the eBL
+"van der Spek, Finkel, Pirngruber & Stevens 2025, Babylonian Chronographic Texts from the Hellenistic Period, WAW 44, sect. 4, p. 932-936",,,in copyright,"date ""297 BCE?""",full text NOT READ; heading quoted from the eBL; snippets of pp. 87, 932, 935 seen in Google Books on 2026-12-25
+"Boiy, T. 2000, Dating Methods During the Early Hellenistic Period, JCS 52, 115-121",https://www.bu.edu/asor/pubs/jcs/52/boiy.pdf,2026-12-24,in copyright,attested regnal years of Alexander III and IV,yes
+"Pinheiro et al. 2026, Automated, auditable dating of the Babylonian Astronomical Diaries, arXiv:2610.34297 and its data",https://arxiv.org/abs/2610.34297,2026-12-24,see arXiv,earlier attempt to date ADART IV; no date for BM 35112,yes
+"Arrian, Anabasis III 16",,,public domain,"Alexander in Babylon, Mazaeus",in translation
+"CDLI P556988 (BM 37037), P364799 (BM 35112)",https://cdli.earth/P556988 ; https://cdli.earth/P364799,2026-12-24,CDLI terms of use,check for an earlier date: none,yes
+"N.A.B.U. 1987-2026, 164 issues",https://sepoa.fr,2026-12-24,free to read,"search by museum number: no mention of 37037, 37109, 35112, 35124",searched as text
+"Livius.org, pages on Gaugamela and the diaries",https://www.livius.org,2026-12-24,see site,search for an earlier connection: none,yes
+"Swiss Ephemeris (pyswisseph 2.10.3.2, Moshier ephemeris)",https://www.astro.com/swisseph/,2026-12-24,AGPL-3.0 or commercial,positions of the moon and planets,yes
+ERFA (pyerfa 2.0.1.5),https://github.com/liberfa/pyerfa,2026-12-24,BSD-3-Clause,long-term precession of the stars,yes
+Hipparcos star positions through HYG 4.1,https://github.com/astronexus/HYG-Database,2026-12-24,CC BY-SA 4.0,data/stars.csv,yes

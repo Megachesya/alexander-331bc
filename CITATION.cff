@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite this package and the sources named in documents/sources.csv."
+title: "BM 37037 + 37109 and BM 35112 + 35124: two copies of an astronomical diary for August 331 BC? Data, programs and working edition"
+type: dataset
+authors:
+  - name: "Megachesya"
+    affiliation: "Independent researcher"
+version: "0.9 (draft)"
+date-released: 2026-12-29
+repository-code: "https://github.com/Megachesya/alexander-331bc"
+url: "https://github.com/Megachesya/alexander-331bc"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - "Babylonian astronomical diaries"
+  - "Alexander the Great"
+  - "Babylon"
+  - "331 BC"
+  - "cuneiform"
+  - "archaeoastronomy"
+abstract: >-
+  Draft, not peer-reviewed. See README.md for the proposal, the level of confidence and the limitations.
